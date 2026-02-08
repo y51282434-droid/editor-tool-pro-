@@ -1,0 +1,23 @@
+
+{
+  "name": "Editor Tool Plus",
+  "short_name": "EditorPlus",
+  "description": "Professional AI Video & Image Enhancer by Yousef Hussein",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#6366f1",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1055/1055683.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1055/1055683.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
